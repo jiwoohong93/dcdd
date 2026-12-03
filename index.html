@@ -207,12 +207,12 @@
     </div>
 
     <h3 class="sub-h">What each component adds</h3>
-    <p class="sec-intro">ImageNet-1K reconstruction with decoders trained for 10K steps. Same image, same encoder outputs; only the conditioning pipeline differs.</p>
+    <p class="sec-intro">ImageNet-1K reconstruction from short 10K-step ablation runs; the full DCDD decoder in the results below is trained for 50K steps. Same image, same encoder outputs; only the conditioning pipeline differs.</p>
     <div class="comp-grid">
+      <figure class="comp gt"><img src="static/images/components/d.jpg" alt="Ground truth"><figcaption><b>Ground truth</b><span>Reference image for the three decodings on the right.</span></figcaption></figure>
       <figure class="comp"><img src="static/images/components/a.jpg" alt="Diffusion decoder conditioned on one code per token"><figcaption><b><span class="t-dd">Diffusion decoder</span> only</b><span>One code per token: noisy, broken textures.</span></figcaption></figure>
       <figure class="comp"><img src="static/images/components/b.jpg" alt="DCDD without logit calibration"><figcaption><b>+ <span class="t-lcdm">LCDM</span>, without <span class="t-lc">LC</span></b><span>Structure returns; contrast and color noise remain.</span></figcaption></figure>
       <figure class="comp ours"><img src="static/images/components/c.jpg" alt="Full DCDD"><figcaption><b>Full DCDD</b><span>Stable color tones, noise suppressed.</span></figcaption></figure>
-      <figure class="comp gt"><img src="static/images/components/d.jpg" alt="Ground truth"><figcaption><b>Ground truth</b><span>Reference image.</span></figcaption></figure>
     </div>
   </div>
 </section>
